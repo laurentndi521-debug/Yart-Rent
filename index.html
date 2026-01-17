@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    <title>Tailwindcss - test</title>
+</head>
+
+<body class="h-full overflow-hidden">
+
+<header class="flex justify-between items-center p-4">
+    <div class="w-[20%] flex items-center space-x-2 p-2">
+        <img class="bg-green-500 h-8 rounded-lg p-1" src="assets/images/icons8-logo-50 (1).png" alt="logo">
+        <p class="hidden lg:inline-block font-bold text-2xl text-green-600">Yard Rent</p>
+    </div>
+    <div class="flex w-[80%] justify-between items-center">
+        <div class="hidden lg:inline-block flex flex-col justify-start items-start">
+        <p>LandLord Link</p>
+        <div class="flex items-center space-x-2">
+            <img class="h-6" src="assets/images/icons8-adresse-30.png" alt="map">
+            <p>2972 Westheimer Rd. Santa Ana, Illinois 85486</p>
+        </div>
+    </div>
+    <div class="flex items-center justify-around space-x-6">
+            <p class="hidden lg:inline-block border-1 border-gray-500 rounded-sm px-4 py-1 hover:tracking-widest hover:scale-115 cursor-pointer duration-300 hover:bg-gray-200">Dashboard</p>
+            <div class="relative border-1 border-gray-500 rounded-sm p-1 hover:scale-115 cursor-pointer duration-300 hover:bg-gray-200">
+                <img class="h-6" src="assets/images/icons8-cloche-100.png" alt="bell">
+                <p class="absolute -top-2 left-5 text-sm border-1 shadow-sm bg-green-900 text-white px-2 rounded-sm">2</p>
+            </div>
+            <div class="relative border-1 border-gray-500 rounded-sm p-1 hover:scale-115 cursor-pointer duration-300 hover:bg-gray-200">
+                <img class="h-6" src="assets/images/icons8-message-50.png" alt="message">
+                <p class="absolute -top-2 left-5 text-sm border-1 shadow-sm bg-green-900 text-white px-2 rounded-sm">3</p>
+            </div>
+            <div class="w-24 flex items-center justify-between space-x-2 border-1 border-gray-500 shadow-sm rounded-full lg:px-2 py-1 lg:w-36">
+                <img class="h-6" src="assets/images/icons8-utilisateur-50 (1).png" alt="user">
+                <p class="hidden lg:inline-block">Leonidas</p>
+                <img src="assets/images/icons8-tri-décroissant-24.png" alt="chevron-down">
+            </div>
+    </div>
+    </div>
+</header>
+
+<main class="flex px-4">
+    <div class="w-[20%] h-150  flex flex-col items-center gap-y-2 mb-32">
+        <div class="flex w-full items-center space-x-2 ">
+            <img class="h-8" src="assets/images/icons8-page-présentation-2-50.png" alt="renter">
+            <p class="hidden lg:inline-block text-sm">Renter Overview</p>
+        </div>
+        <div class="flex w-full items-center space-x-2 ">
+            <img class="h-8" src="assets/images/icons8-la-publicité-50.png" alt="pub">
+            <p class="hidden lg:inline-block text-sm ">Notice/Announcement</p>
+        </div>
+        <div class="flex w-full items-center space-x-2">
+            <img class="h-8" src="assets/images/icons8-date-de-maintenance-50.png" alt="Request">
+            <p class="hidden lg:inline-block text-sm">Maintenance/Request</p>
+        </div>
+        <div class="flex w-full items-center space-x-2">
+            <img class="h-8" src="assets/images/icons8-déclaration-66.png" alt="declaration">
+            <p class="hidden lg:inline-block text-sm">Monthly Statements</p>
+        </div>
+        <div class="flex w-full items-center space-x-2">
+            <img class="h-8" src="assets/images/icons8-carte-en-cours-d'utilisation-50.png" alt="cards">
+            <p class="hidden lg:inline-block text-sm">Payment</p>
+        </div>
+        <div class="flex w-full items-center space-x-2">
+            <img class="h-8" src="assets/images/icons8-crew.png" alt="users">
+            <p class="hidden lg:inline-block text-sm">Residents</p>
+        </div>
+        <div class="flex w-full items-center space-x-2">
+            <img class="h-8" src="assets/images/icons8-empreinte-de-chat-50.png" alt="pets">
+            <p class="hidden lg:inline-block text-sm">My Pets</p>
+        </div>
+        <div class="flex w-full items-center space-x-2">
+            <img class="h-8" src="assets/images/icons8-stationnement-intérieur-50.png" alt="vehicles">
+            <p class="hidden lg:inline-block text-sm">My Vehicles</p>
+        </div>
+        <div class="flex w-full items-center space-x-2">
+            <img class="h-8" src="assets/images/icons8-facture-64.png" alt="bills">
+            <p class="hidden lg:inline-block text-sm">Utility Bills</p>
+        </div>
+        <div class="flex w-full items-center space-x-2">
+            <img class="h-8" src="assets/images/icons8-vente-immobilière-50.png" alt="rent">
+            <p class="hidden lg:inline-block text-sm">Lease & Rent</p>
+        </div>
+        <div class="flex w-full items-center space-x-2">
+            <img class="h-8" src="assets/images/icons8-document-128.png" alt="docs">
+            <p class="hidden lg:inline-block text-sm">Documents</p>
+        </div>
+         <div class="flex w-full items-center space-x-2">
+            <img class="h-8" src="assets/images/icons8-sécurité-vérifiée-50.png" alt="security">
+            <p class="hidden lg:inline-block text-sm">Renter Insurance</p>
+        </div>
+    </div>
+    <div class="w-[80%] h-220 lg:h-120 bg-gray-200 overflow-auto mb-6">
+        <div class=" flex items-center justify-between py-6 px-2">
+            <p class="font-bold text-2xl">Maintenance Request</p>
+            <div class="hidden lg:inline-block flex items-center bg-green-500 rounded-lg p-2 space-x-2 cursor-pointer hover:bg-green-200 ring-1 ring-green-300 ">
+                <img class="inline" src="assets/images/icons8-plus-24.png" alt="plus">
+                <p class="inline w-full text-white font-bold hover:tracking-widest hover:text-green-500 duration-300" id="bouton-create-request">Create Request</p>
+            </div>
+        </div>
+        <div class="mx-6">
+            <div class="flex flex-col items-center" id="display">
+                <div class="w-full p-4 flex items-center justify-between bg-gray-300 rounded-lg text-gray-600 font-bold">
+                    <div>
+                        <p>Issue Title</p>
+                    </div>
+                    <div class="hidden lg:inline-block flex items-center space-x-30 mr-16">
+                        <p class="inline">Date Submitted</p>
+                        <p class="inline">Status</p>
+                        <p class="inline">Action</p>
+                    </div>
+                </div>
+                <div class="w-full bg-white px-2 flex flex-col lg:items-center space-y-2 py-8 border-1 border-gray-300 lg:flex lg:flex-row lg:w-full lg:justify-between">
+                    <div>
+                        <p class="font-bold">AC not Leaking Light builbworking...</p>
+                    </div>
+                    <div class="flex items-center justify-between lg:flex items-center lg:space-x-27 lg:mr-2">
+                        <p class="">April, 20, 2025</p>
+                        <p class="bg-yellow-200 text-yellow-500 px-2 rounded-full">Pending</p>
+                        <div class="hidden lg:flex items-center justify-center space-x-2">
+                            <p class="border-gray-300 border-2 px-4 py-1 rounded-lg">View</p>
+                            <img class="border-gray-300 border-2 rounded-lg" src="assets/images/icons8-plus-26.png" alt="plusS">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full bg-white px-2 flex flex-col lg:items-center space-y-2 py-8 border-1 border-gray-300 lg:flex lg:flex-row lg:w-full lg:justify-between">
+                    <div>
+                        <p class="font-bold">AC not Leaking Light builbworking...</p>
+                    </div>
+                    <div class="flex items-center justify-between lg:flex items-center lg:space-x-27 lg:mr-2">
+                        <p class="">April, 20, 2025</p>
+                        <p class="bg-yellow-200 text-yellow-500 px-2 rounded-full">Pending</p>
+                        <div class="hidden lg:flex items-center justify-center space-x-2">
+                            <p class="border-gray-300 border-2 px-4 py-1 rounded-lg">View</p>
+                            <img class="border-gray-300 border-2 rounded-lg" src="assets/images/icons8-plus-26.png" alt="plusS">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full bg-white px-2 flex flex-col lg:items-center space-y-2 py-8 border-1 border-gray-300 lg:flex lg:flex-row lg:w-full lg:justify-between">
+                    <div>
+                        <p class="font-bold">AC not Leaking Light builbworking...</p>
+                    </div>
+                    <div class="flex items-center justify-between lg:flex items-center lg:space-x-27 lg:mr-2">
+                        <p class="">April, 20, 2025</p>
+                        <p class="bg-yellow-200 text-yellow-500 px-2 rounded-full">Pending</p>
+                        <div class="hidden lg:flex items-center justify-center space-x-2">
+                            <p class="border-gray-300 border-2 px-4 py-1 rounded-lg">View</p>
+                            <img class="border-gray-300 border-2 rounded-lg" src="assets/images/icons8-plus-26.png" alt="plusS">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full bg-white px-2 flex flex-col lg:items-center space-y-2 py-8 border-1 border-gray-300 lg:flex lg:flex-row lg:w-full lg:justify-between">
+                    <div>
+                        <p class="font-bold">AC not Leaking Light builbworking...</p>
+                    </div>
+                    <div class="flex items-center justify-between lg:flex items-center lg:space-x-27 lg:mr-2">
+                        <p class="">April, 20, 2025</p>
+                        <p class="bg-yellow-200 text-yellow-500 px-2 rounded-full">Pending</p>
+                        <div class="hidden lg:flex items-center justify-center space-x-2">
+                            <p class="border-gray-300 border-2 px-4 py-1 rounded-lg">View</p>
+                            <img class="border-gray-300 border-2 rounded-lg" src="assets/images/icons8-plus-26.png" alt="plusS">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full bg-white px-2 flex flex-col lg:items-center space-y-2 py-8 border-1 border-gray-300 lg:flex lg:flex-row lg:w-full lg:justify-between">
+                    <div>
+                        <p class="font-bold">AC not Leaking Light builbworking...</p>
+                    </div>
+                    <div class="flex items-center justify-between lg:flex items-center lg:space-x-27 lg:mr-2">
+                        <p class="">April, 20, 2025</p>
+                        <p class="bg-yellow-200 text-yellow-500 px-2 rounded-full">Pending</p>
+                        <div class="hidden lg:flex items-center justify-center space-x-2">
+                            <p class="border-gray-300 border-2 px-4 py-1 rounded-lg">View</p>
+                            <img class="border-gray-300 border-2 rounded-lg" src="assets/images/icons8-plus-26.png" alt="plusS">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full bg-white px-2 flex flex-col lg:items-center space-y-2 py-8 border-1 border-gray-300 lg:flex lg:flex-row lg:w-full lg:justify-between">
+                    <div>
+                        <p class="font-bold">AC not Leaking Light builbworking...</p>
+                    </div>
+                    <div class="flex items-center justify-between lg:flex items-center lg:space-x-27 lg:mr-2">
+                        <p class="">April, 20, 2025</p>
+                        <p class="bg-yellow-200 text-yellow-500 px-2 rounded-full">Pending</p>
+                        <div class="hidden lg:flex items-center justify-center space-x-2">
+                            <p class="border-gray-300 border-2 px-4 py-1 rounded-lg">View</p>
+                            <img class="border-gray-300 border-2 rounded-lg" src="assets/images/icons8-plus-26.png" alt="plusS">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full bg-white px-2 flex flex-col lg:items-center space-y-2 py-8 border-1 border-gray-300 lg:flex lg:flex-row lg:w-full lg:justify-between">
+                    <div>
+                        <p class="font-bold">AC not Leaking Light builbworking...</p>
+                    </div>
+                    <div class="flex items-center justify-between lg:flex items-center lg:space-x-27 lg:mr-2">
+                        <p class="">April, 20, 2025</p>
+                        <p class="bg-yellow-200 text-yellow-500 px-2 rounded-full">Pending</p>
+                        <div class="hidden lg:flex items-center justify-center space-x-2">
+                            <p class="border-gray-300 border-2 px-4 py-1 rounded-lg">View</p>
+                            <img class="border-gray-300 border-2 rounded-lg" src="assets/images/icons8-plus-26.png" alt="plusS">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full bg-white px-2 flex flex-col lg:items-center space-y-2 py-8 border-1 border-gray-300 lg:flex lg:flex-row lg:w-full lg:justify-between">
+                    <div>
+                        <p class="font-bold">AC not Leaking Light builbworking...</p>
+                    </div>
+                    <div class="flex items-center justify-between lg:flex items-center lg:space-x-27 lg:mr-2">
+                        <p class="">April, 20, 2025</p>
+                        <p class="bg-yellow-200 text-yellow-500 px-2 rounded-full">Pending</p>
+                        <div class="hidden lg:flex items-center justify-center space-x-2">
+                            <p class="border-gray-300 border-2 px-4 py-1 rounded-lg">View</p>
+                            <img class="border-gray-300 border-2 rounded-lg" src="assets/images/icons8-plus-26.png" alt="plusS">
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="flex items-center justify-end space-x-1 bg-white py-8 px-2">
+                <img class="p-2 h-10 border-1 rounded-xl border-gray-400 cursor-pointer" src="assets/images/left.png" alt="left">
+                <span class="px-4 py-2  border-1 rounded-xl bg-white border-gray-400 cursor-pointer">1</span>
+                <a class="px-4 py-2 hidden lg:inline  border-1 rounded-xl bg-white border-gray-400 cursor-pointer" >2</a>
+                <span class="px-4 py-2  border-1 rounded-xl bg-white border-gray-400 cursor-pointer">...</span>
+                <span class="px-4 py-2 hidden lg:inline border-1 rounded-xl bg-white border-gray-400 cursor-pointer">6</span>
+                <span class="px-4 py-2  border-1 rounded-xl bg-white border-gray-400 cursor-pointer">7</span>
+                <img class="p-2 h-10  border-1 rounded-xl border-gray-400 cursor-pointer" src="assets/images/right.png" alt="right">
+            </div>
+        </div>
+        
+    </div>
+
+    <div id="modal" class="fixed inset-0 hidden items-center justify-center backdrop-blur-md z-50">
+             <form method="get" class="bg-white fixed left-100 top-20 h-96 shadow-lg duration-300 rounded-xl justify-center items-center flex flex-col py-6 w-128">
+                <p class="relative font-bold text-2xl">Formulaire</p>
+                <p class="cursor-pointer absolute top-1 right-3 border-1 px-3 py-1 rounded-lg bg-red-600 border-red-500 text-white text-xl" id="close">x</p>
+                <div class="flex flex-col space-y-2 mb-4">
+                    <label for="issue">Issue Title</label>
+                    <input class="w-96 border-1 rounded-xl py-1 px-2" type="text" name="issue" id="issue">
+                </div>
+                <div class="flex flex-col space-y-2 mb-4    ">
+                    <label for="issue">Date Submitted</label>
+                    <input class="w-96 border-1 rounded-xl py-1 px-2" type="date" name="date" id="date">
+                </div>
+                <div class="flex flex-col space-y-2 mb-4">
+                    <label for="status">Status</label>
+                    <select class="w-96 border-1 rounded-xl py-1 px-2" name="status" id="status">
+                        <option value="">------------------</option>
+                        <option value="pending">Pending</option>
+                        <option value="progress">In Progress</option>
+                        <option value="done">Done</option>
+                        <option value="decline">Decline</option>
+                    </select>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <input class="bg-green-500 text-white px-4 py-2 rounded-lg cursor-pointer" type="submit" value="Valider" id="valider">
+                    <input class="bg-red-500 text-white px-4 py-2 rounded-lg cursor-pointer" type="button" value="Annuler" id="annuler">
+                </div>
+                
+            </form>
+      
+    </div>
+    
+    
+</main>
+
+
+    
+    
+        <script src="scripts/script.js"></script>
+        
+</body>
+</html>
